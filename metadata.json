@@ -1,0 +1,6 @@
+{
+  "name": "RHR Engineering — Heavy Truck Repair & Precision Manufacturing",
+  "description": "RHR Engineering PTY LTD in Milnerton, Cape Town: heavy-duty truck and trailer repairs, precision CNC manufacturing, hydraulic rebuilds, and 24/7 mobile dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

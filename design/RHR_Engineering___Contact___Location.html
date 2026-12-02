@@ -1,0 +1,472 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RHR Engineering — Contact &amp; Location</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fe5e1a20eb038281===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C0C7D6',
+        'on-primary': '#151C27',
+        'primary-container': '#2D3440',
+        'on-primary-container': '#E2E2E9',
+        'secondary': '#D97724',
+        'on-secondary': '#151C27',
+        'secondary-container': '#B65C01',
+        'on-secondary-container': '#FFFFFF',
+        'tertiary': '#D7C4A9',
+        'on-tertiary': '#3A2F1C',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#111318',
+        'on-background': '#E2E2E9',
+        'surface': '#111318',
+        'surface-dim': '#0C0E13',
+        'surface-bright': '#37393F',
+        'surface-container-lowest': '#0C0E13',
+        'surface-container-low': '#1A1C21',
+        'surface-container': '#1E2025',
+        'surface-container-high': '#282A2F',
+        'surface-container-highest': '#33353A',
+        'on-surface': '#E2E2E9',
+        'on-surface-variant': '#A4ABBA',
+        'outline': '#585F6C',
+        'outline-variant': '#2E3036',
+        'inverse-surface': '#E2E2E9',
+        'inverse-on-surface': '#1A1C21',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Schibsted Grotesk"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Schibsted Grotesk"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Recursive:wght@400;500;600&amp;family=Schibsted+Grotesk:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility & Navigation Shell (Parity with RHREngineeringHome.html) -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <!-- Dispatch Strip -->
+      <div class="border-b border-outline-variant bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-primary tabular-nums">
+              MILNERTON, CAPE TOWN // RHR ENGINEERING PTY LTD
+            </span>
+            <span class="hidden sm:inline text-outline">|</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline font-mono text-label-sm uppercase text-on-surface-variant tabular-nums">
+              TRUCK &amp; TRAILER REPAIRS • PRECISION ENGINEERING
+            </span>
+          </div>
+          <a href="tel:+27216120939" class="inline-flex items-center gap-gutter-xs font-mono text-label-sm uppercase text-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change tabular-nums">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span data-design-text-token="label-sm">SHOP DESK: +27 21 612 0939</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Main Header Bar -->
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Mark -->
+        <a href="../rhr-engineering-home/RHREngineeringHome.html" class="flex items-center gap-gutter-md group">
+          <div class="w-10 h-10 bg-primary-container border border-outline flex items-center justify-center rounded-sm group-hover:border-secondary transition-colors duration-state-change ease-state-change">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 4H14L19 9V20H3V4Z" stroke="#C0C7D6" stroke-width="2"></path>
+              <path d="M7 10H13M7 14H15" stroke="#D97724" stroke-width="2"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tracking-tight uppercase leading-none whitespace-nowrap">RHR ENGINEERING</span>
+            <span data-design-text-token="label-sm" class="hidden sm:block font-mono text-label-sm text-on-surface-variant uppercase">TRUCK &amp; TRAILER • MILNERTON</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../rhr-engineering-home/RHREngineeringHome.html#services" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="../rhr-engineering-home/RHREngineeringHome.html#capabilities" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Machining Specs</span>
+          </a>
+          <a href="../rhr-engineering-home/RHREngineeringHome.html#heritage" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">History &amp; Team</span>
+          </a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg uppercase text-secondary border-b-2 border-secondary pb-1">
+            <span data-design-text-token="label-lg">Shop Location</span>
+          </a>
+        </nav>
+
+        <!-- Primary Direct Contact Action -->
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="tel:+27216120939" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 sm:py-3 bg-secondary text-on-secondary rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-secondary-container hover:text-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg">Contact Shop</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Page Header Band -->
+      <section class="border-b border-outline-variant bg-surface-container-lowest py-section">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 bg-surface-container border border-outline-variant rounded-sm">
+            <span class="w-2 h-2 bg-secondary rounded-none" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-primary tabular-nums">
+              13 LONGCLAW DR, MILNERTON, CAPE TOWN, 7441
+            </span>
+          </div>
+
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase text-balance">
+            Contact &amp; Workshop Location
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+            Bring your commercial trucks, trailers, or mechanical components directly to our Milnerton workshop, or call our shop desk to schedule bay time.
+          </p>
+        </div>
+      </section>
+
+      <!-- Key Contact, Address & Operating Hours Grid -->
+      <section class="border-b border-outline-variant bg-surface py-section">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-3 border border-outline-variant bg-surface-container rounded-sm divide-y lg:divide-y-0 lg:divide-x divide-outline-variant">
+
+            <!-- Address Cell -->
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-secondary">WORKSHOP ADDRESS</span>
+                  <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">location_on</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                  13 Longclaw Dr, Milnerton
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Cape Town, 7441 • South Africa
+                </p>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Located in the Milnerton / Montague Gardens industrial hub with wide-gate access for interlink trucks and trailers.
+                </p>
+              </div>
+              <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+                <button id="copy-address-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-primary hover:text-secondary transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                  <span data-design-text-token="label-lg">Copy Address</span>
+                </button>
+                <span id="copy-address-status" data-design-text-token="label-sm" class="hidden font-mono text-label-sm uppercase text-secondary">COPIED</span>
+              </div>
+            </div>
+
+            <!-- Phone & Direct Desk Cell -->
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-secondary">DIRECT PHONE</span>
+                  <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">call</span>
+                </div>
+                <a href="tel:+27216120939" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface hover:text-secondary transition-colors duration-state-change ease-state-change tabular-nums">
+                  +27 21 612 0939
+                </a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Speak directly with our workshop supervisor for truck &amp; trailer repair scheduling, breakdown coordination, or machining lead times.
+                </p>
+              </div>
+              <div class="pt-gutter-md border-t border-outline-variant">
+                <a href="tel:+27216120939" class="inline-flex items-center gap-gutter-sm font-label text-label-lg uppercase text-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Call Workshop Now</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Operating Hours Cell -->
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-secondary">OPERATING HOURS</span>
+                  <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">schedule</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                  Workshop Schedule
+                </h2>
+                <ul class="flex flex-col gap-gutter-sm pt-gutter-xs font-mono text-mono-md tabular-nums">
+                  <li class="flex items-center justify-between border-b border-outline-variant pb-gutter-xs">
+                    <span class="text-on-surface-variant">Mon – Thu</span>
+                    <span class="text-on-surface">7:00 AM – 4:30 PM</span>
+                  </li>
+                  <li class="flex items-center justify-between border-b border-outline-variant pb-gutter-xs">
+                    <span class="text-on-surface-variant">Friday</span>
+                    <span class="text-on-surface">7:00 AM – 3:00 PM</span>
+                  </li>
+                  <li class="flex items-center justify-between">
+                    <span class="text-on-surface-variant">Sat – Sun</span>
+                    <span class="text-outline">Closed</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-gutter-md border-t border-outline-variant">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-on-surface-variant">
+                  SAST (UTC+2) • BY APPOINTMENT OR DROP-IN
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Facility Map & Heavy-Haul Approach -->
+      <section class="border-b border-outline-variant bg-surface-container-low py-section">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+          <!-- Map Visual -->
+          <div class="lg:col-span-7 border border-outline-variant bg-surface-container rounded-sm overflow-hidden flex flex-col">
+            <div class="aspect-video w-full bg-surface-container-lowest overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-qcDLpWAMsakUFnTFRnHK5raFRL11i_wPuDmmObKGvvMTmBH20W8PaQGALCJw7MMTlefchqaeOU5WZsN4vEaK_nZyEgYoI5GYd30RIVh4rhcnDi887Bgg_-dnRLckVVH5VZhQ0KPL4ld4rj1aEkVi0MB5p6Gisw52JNHSd4cFHg_YEuq6spIUFTIozibsBSbCwSReXFF2ZMfUt9i87G9sc0ISRCetnm6SCQ2nF8tXpI4VYCUleWoTJNPHEG8IcmE" alt="Road access map to RHR Engineering PTY LTD at 13 Longclaw Dr, Milnerton, Cape Town" class="w-full h-full object-cover" data-stitch-original-src="921d09cc200a9d1e===../../images/milnerton_location_map.jpg">
+            </div>
+            <div class="p-gutter-lg border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-secondary">GPS &amp; STREET REFERENCE</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">
+                  13 LONGCLAW DR, MILNERTON, CAPE TOWN, 7441
+                </span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-primary tabular-nums">
+                MONTAGUE GARDENS CORRIDOR
+              </span>
+            </div>
+          </div>
+
+          <!-- Heavy Truck Access & Directions -->
+          <div class="lg:col-span-5 border border-outline-variant bg-surface-container rounded-sm p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-secondary">DIRECTIONS &amp; YARD ACCESS</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface uppercase">
+                Heavy Truck &amp; Trailer Approach
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Easily accessible from the N7 highway and Bosmansdam Road, avoiding tight residential turns for long-wheelbase rigs and articulated trailers.
+              </p>
+
+              <div class="flex flex-col gap-gutter-md pt-gutter-sm">
+                <div class="flex items-start gap-gutter-md border-t border-outline-variant pt-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">directions</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">From N7 / Bosmansdam Rd</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Turn onto Montague Drive, continue into Longclaw Drive; facility gate is on No. 13.</span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-gutter-md border-t border-outline-variant pt-gutter-md">
+                  <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">local_shipping</span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Trailer Staging &amp; Clearance</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">High-clearance workshop bays and level hardstand yard for unhitching and turnaround.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="#inquiry" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 bg-surface-container-high border border-outline text-primary rounded-sm font-label text-label-lg uppercase tracking-wider hover:border-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Send Workshop Message</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Direct Workshop Inquiry Form -->
+      <section id="inquiry" class="bg-surface py-section">
+        <div class="max-w-4xl mx-auto px-page-margin">
+          <div class="bg-surface-container border border-outline-variant rounded-sm p-gutter-xl">
+            <form id="location-inquiry-form" class="flex flex-col gap-gutter-lg" novalidate>
+              <div class="border-b border-outline-variant pb-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-secondary">BOOKING &amp; RFQ DESK</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface uppercase">Message the Milnerton Workshop</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Share your truck or trailer repair requirements or attach job details for a direct call back during shop hours.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-primary">Your Name &amp; Company</span>
+                  <input id="loc-name" type="text" required placeholder="e.g. Johan van der Merwe — Cape Haulage" class="w-full px-gutter-md py-3 bg-surface-container-lowest border border-outline-variant rounded-sm font-body text-body-md text-on-surface placeholder:text-outline focus:border-secondary focus:ring-1 focus:ring-secondary focus:outline-none transition-colors duration-state-change ease-state-change">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-primary">Contact Phone Number</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-lg pointer-events-none">call</span>
+                    <input id="loc-phone" type="tel" inputmode="tel" required placeholder="+27 21 612 0939" class="w-full pl-11 pr-gutter-md py-3 bg-surface-container-lowest border border-outline-variant rounded-sm font-body text-body-md text-on-surface placeholder:text-outline focus:border-secondary focus:ring-1 focus:ring-secondary focus:outline-none transition-colors duration-state-change ease-state-change tabular-nums">
+                  </div>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-primary">Repair or Engineering Scope</span>
+                <textarea id="loc-details" rows="4" required placeholder="Describe truck/trailer model, repair needed, or machining specifications..." class="w-full px-gutter-md py-3 bg-surface-container-lowest border border-outline-variant rounded-sm font-body text-body-md text-on-surface placeholder:text-outline focus:border-secondary focus:ring-1 focus:ring-secondary focus:outline-none transition-colors duration-state-change ease-state-change"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 bg-secondary text-on-secondary rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-secondary-container hover:text-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg">Send Shop Inquiry</span>
+                </button>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-on-surface-variant tabular-nums">
+                  MON–THU 7:00–16:30 • FRI 7:00–15:00
+                </span>
+              </div>
+
+              <div id="loc-confirmation" class="hidden p-gutter-md bg-surface-container-lowest border border-secondary rounded-sm">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">
+                  Inquiry received for 13 Longclaw Dr, Milnerton. For urgent bay booking, call <span class="font-mono text-secondary tabular-nums">+27 21 612 0939</span>.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Parity with RHREngineeringHome.html) -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface uppercase">RHR ENGINEERING PTY LTD</span>
+          <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-on-surface-variant tabular-nums">
+            © 2026 RHR ENGINEERING PTY LTD • 13 LONGCLAW DR, MILNERTON, CAPE TOWN, 7441
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../rhr-engineering-home/RHREngineeringHome.html#services" class="font-mono text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">Services</a>
+          <a href="../rhr-engineering-home/RHREngineeringHome.html#capabilities" class="font-mono text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">Specs</a>
+          <a href="../rhr-engineering-home/RHREngineeringHome.html#heritage" class="font-mono text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">History &amp; Team</a>
+          <a href="#top" class="font-mono text-label-sm uppercase text-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change">Contact Shop</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var copyBtn = document.getElementById('copy-address-btn');
+      var copyStatus = document.getElementById('copy-address-status');
+      if (copyBtn && copyStatus) {
+        copyBtn.addEventListener('click', function () {
+          var address = '13 Longclaw Dr, Milnerton, Cape Town, 7441';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(address).catch(function () {});
+          }
+          copyStatus.classList.remove('hidden');
+          setTimeout(function () {
+            copyStatus.classList.add('hidden');
+          }, 2500);
+        });
+      }
+
+      var form = document.getElementById('location-inquiry-form');
+      var confirmation = document.getElementById('loc-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var nameInput = document.getElementById('loc-name');
+          var phoneInput = document.getElementById('loc-phone');
+          var detailsInput = document.getElementById('loc-details');
+          if (!nameInput.value.trim() || !phoneInput.value.trim() || !detailsInput.value.trim()) {
+            form.reportValidity();
+            return;
+          }
+          confirmation.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
